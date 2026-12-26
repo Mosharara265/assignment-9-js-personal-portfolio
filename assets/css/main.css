@@ -1,0 +1,47 @@
+#portfolio-filters .portfolio-filter {
+  background-image: none;
+}
+
+#portfolio-filters .portfolio-filter:not(.active) {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  border-color: #334155;
+}
+
+#portfolio-filters .portfolio-filter.active {
+  color: #ffffff;
+  border-color: transparent;
+  background-image: linear-gradient(
+    to right,
+    var(--color-primary, #6366f1),
+    var(--color-secondary, #8b5cf6)
+  );
+}
+.carousel-indicator[aria-selected="true"] {
+  background-color: var(--color-accent, #ec4899);
+  scale: 1.25;
+}
+
+.color-option {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 9999px;
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color-option:hover {
+  transform: scale(1.1);
+}
+
+.color-option[aria-pressed="true"] {
+  border-color: #ffffff6a;
+  box-shadow: 0 0 0 2px var(--color-primary, #6366f1);
+}
+
+
+.font-option.active {
+  border-color: var(--color-primary, #6366f1);
+}
+
